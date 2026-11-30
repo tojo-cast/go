@@ -31,20 +31,34 @@
       "coverImage": "https://tojo-cast.com/assets/images/cast-b-1.jpeg"
     },
     {
-      "id": "cast-c",
-      "name": "朝陽",
-      "catch": "身長:174cm、体重:72kg",
-      "age": 38,
+      "id": "CSTshun2026",
+      "name": "しゅん",
+      "age": 23,
       "skills": [
-        "包容力",
+        "イケメン系",
         "癒し系"
       ],
-      "profile": "【自己紹介】\nはじめまして、アサヒです。\n少しでもホッとできる時間を過ごせたら嬉しいです。\n勤務日は多くありませんが、お会いできた際は心を込めて寄り添わせていただきます。\nぜひ気軽にお声がけください。\n\n\n【店長コメント】\n大人の余裕と包容力、一緒にいるだけで自然と安心できる不思議な魅力を持っています。\n無理に盛り上げるのではなく、相手のペースに合わせて寄り添えるタイプなので、気を張らずに過ごしたい方にはぴったりです。",
+      "profile": "【自己紹介】\nはじめまして！プロフィールを見てくれてありがとうございます！\n楽しい時間も、癒やされる時間も大切にしたいと思っています！\n最初は緊張していても大丈夫ですので自然体で、素敵な時間を一緒に過ごしましょう！\nお会いできるのを楽しみにしています！\n\n\n【店長コメント】\n丁寧で優しい人柄の中に、どこかクールな一面も併せ持つ魅力たっぷりのキャストです！\n気を張らず、ありのままの自分で過ごせる心地よい時間を提供してくれます。",
       "images": [
-        "https://tojo-cast.com/assets/images/cast-c-1.jpeg",
-        "https://tojo-cast.com/assets/images/cast-c-2.jpeg"
+        "https://tojo-cast.com/assets/images/shun1.jpeg",
+        "https://tojo-cast.com/assets/images/shun2.jpeg"
       ],
-      "coverImage": "https://tojo-cast.com/assets/images/cast-c-1.jpeg"
+      "coverImage": "https://tojo-cast.com/assets/images/shun1.jpeg"
+    },
+    {
+      "id": "CSTchika2026",
+      "name": "ちかげ",
+      "age": 27,
+      "skills": [
+        "包容力",
+        "紳士系"
+      ],
+      "profile": "【店長コメント】\n豊富な社会人経験に裏打ちされた、落ち着きのある丁寧な接客が魅力のキャストです！\n誠実で思いやりにあふれた魅力があり、はじめての方でも安心してすてきな時間を過ごせます。",
+      "images": [
+        "https://tojo-cast.com/assets/images/chikage1.png",
+        "https://tojo-cast.com/assets/images/chikage2.png"
+      ],
+      "coverImage": "https://tojo-cast.com/assets/images/chikage1.png"
     }
   ]
 }
